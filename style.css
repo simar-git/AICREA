@@ -1,0 +1,265 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  height: auto;
+  width: 100%;
+}
+
+body {
+  background-color: rgb(226, 226, 226);
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  border-radius: 3rem;
+  flex: 1;
+  width: 100%;
+  padding: 2.5rem 3.5rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 1.5rem;
+}
+
+.logo > h3 {
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav-inner-links > ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style-type: none;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.nav-inner-links > ul > li {
+  cursor: pointer;
+  transition: color ease-in-out 0.2s;
+}
+
+.nav-inner-links > ul > li:hover {
+  color: blueviolet;
+}
+
+.nav-btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.nav-btn-first {
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 400;
+  transition: color ease-in-out 0.2s;
+}
+
+.nav-btn-first:hover {
+  color: blueviolet;
+}
+
+.nav-btn-second {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.35rem 0.35rem 0.35rem 1.5rem;
+  cursor: pointer;
+  background-color: #2d2d2d;
+  color: white;
+  border-radius: 2rem;
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.nav-btn-second i {
+  background-color: blueviolet;
+  border-radius: 50%;
+  padding: 0.8rem;
+  transition: transform ease-in-out 0.2s;
+}
+
+.nav-btn-second:hover i {
+  transform: scale(1.3);
+}
+
+#hero {
+  width: 100%;
+  flex-grow: 1;
+  margin-top: 3.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.hero-about-brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  padding: 0.5rem 0rem;
+  gap: 1rem;
+}
+
+.title {
+  display: inline-block;
+  height: 3.8rem;
+  width: 10rem;
+  border-radius: 5rem;
+
+  background: url(https://plus.unsplash.com/premium_photo-1671359582867-c81950d761f9?q=80&w=1160&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-about-brand h1 {
+  font-size: 5rem;
+  word-spacing: 5px;
+  font-weight: 400;
+  line-height: 95px;
+}
+
+.works {
+  display: inline-flex;
+  align-items: center;
+  background-color: white;
+  vertical-align: middle;
+  gap: 0.7rem;
+
+  padding: 0.8rem 1rem;
+  margin-left: 1rem;
+  border-radius: 5rem;
+}
+
+.works p {
+  font-size: 1rem;
+}
+
+.about-contact {
+  padding: 2.5rem 0rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about-btn {
+  padding: 0.8rem 1.5rem;
+  word-spacing: 3px;
+  text-transform: uppercase;
+  vertical-align: center;
+  border-radius: 5rem;
+  border: none;
+  background-color: blueviolet;
+  color: white;
+  font-size: 0.8rem;
+}
+
+.about-btn i {
+  font-size: 1rem;
+  vertical-align: center;
+}
+
+.about-contact a {
+  color: black;
+  font-size: 1rem;
+}
+
+.about-partners {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-partners p {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.partner-name {
+  display: flex;
+
+  font-size: 2rem;
+  gap: 3rem;
+}
+
+.brand-img {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+
+  grid-template-areas:
+    "one one"
+    "two three";
+  grid-gap: 1.5rem;
+}
+
+.hero-img-one {
+  height: 100%;
+  width: 100%;
+  grid-area: one;
+}
+
+.hero-img-one img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2.5rem;
+}
+
+.hero-img-two {
+  height: 100%;
+  width: 100%;
+  grid-area: two;
+}
+
+.hero-img-two img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2.5rem;
+}
+
+.hero-img-three {
+  height: 100%;
+  width: 100%;
+  grid-area: three;
+}
+
+.hero-img-three img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2.5rem;
+}
